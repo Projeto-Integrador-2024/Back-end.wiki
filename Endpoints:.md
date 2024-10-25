@@ -1,5 +1,4 @@
 # ALUNOS
-***
 * GET (todos):
   * Rota: _/ALUNO/GET_ALL_
   * Descrição: Retorna todos os alunos.
@@ -20,5 +19,31 @@
 &emsp;&emsp;&emsp;&emsp;&emsp;"cpf": "00000000000",  
 &emsp;&emsp;&emsp;&emsp;&emsp;}  
 &emsp;&emsp;&emsp;&emsp;]  
-
 	Código de Status: 200 OK
+
+* GET (específico):
+  * Rota: _/ALUNO/GET_BY_ID
+  * Descrição: Retorna todos os alunos.
+  * Parâmetros: nenhum
+  * Resposta de sucesso:<br>  
+    json:  
+&emsp;&emsp;&emsp;&emsp;[  
+&emsp;&emsp;&emsp;&emsp;&emsp;{  
+&emsp;&emsp;&emsp;&emsp;&emsp;"ra": a0000001,  
+&emsp;&emsp;&emsp;&emsp;&emsp;"nome": "nome_teste",  
+&emsp;&emsp;&emsp;&emsp;&emsp;"periodo": 2,  
+&emsp;&emsp;&emsp;&emsp;&emsp;"cpf": "00000000000",  
+&emsp;&emsp;&emsp;&emsp;&emsp;},  
+&emsp;&emsp;&emsp;&emsp;&emsp;{  
+&emsp;&emsp;&emsp;&emsp;&emsp;"ra": a0000002,  
+&emsp;&emsp;&emsp;&emsp;&emsp;"nome": "nome_teste",  
+&emsp;&emsp;&emsp;&emsp;&emsp;"periodo": "descricao_teste",  
+&emsp;&emsp;&emsp;&emsp;&emsp;"cpf": "00000000000",  
+&emsp;&emsp;&emsp;&emsp;&emsp;}  
+&emsp;&emsp;&emsp;&emsp;]  
+	Código de Status: 200 OK
+***
+# Professores  
+***
+# Vagas  
+
