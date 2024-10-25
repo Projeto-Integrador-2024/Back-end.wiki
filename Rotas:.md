@@ -1,4 +1,4 @@
-# ALUNOS:
+# ALUNOS
 ***
 * GET (todos):
   * Rota: _/ALUNO/GET_ALL_
