@@ -1,2 +1,0 @@
-* [Documentação](https://github.com/Projeto-Integrador-2024/Back-end/wiki/DOCUMENTA%C3%87%C3%83O:)
- * [Endpoints](https://github.com/Projeto-Integrador-2024/Back-end/wiki/DOCUMENTA%C3%87%C3%83O:#1-endpoints)
