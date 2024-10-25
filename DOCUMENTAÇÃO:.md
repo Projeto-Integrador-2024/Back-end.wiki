@@ -1,5 +1,6 @@
-# ALUNOS
- ## GET (todos):
+# ENDPOINTS
+## ALUNOS
+ ### GET (todos):
   * Rota: _/ALUNO/GET_ALL_
   * Descrição: Retorna todos os alunos.
   * Parâmetros: nenhum
@@ -20,7 +21,7 @@
 &emsp;&emsp;&emsp;&emsp;&emsp;}  
 &emsp;&emsp;&emsp;&emsp;]  
 	Código de Status: 200 OK
-## GET (específico):
+### GET (específico):
   * Rota: _/ALUNO/GET_BY_ID
   * Descrição: Retorna todos os alunos.
   * Parâmetros: nenhum
