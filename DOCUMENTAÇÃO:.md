@@ -91,6 +91,12 @@
 ***
 # 2. MODELOS
 ## 2.1 ALUNO
+### 2.1.1 ATRIBUTOS
+### 2.1.2 MÉTODOS
 ## 2.2 PROFESSOR
+### 2.2.1 ATRIBUTOS
+### 2.2.2 MÉTODOS
 ## 2.3 VAGA
+### 2.3.1 ATRIBUTOS
+### 2.3.2 MÉTODOS
 
