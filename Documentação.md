@@ -8,47 +8,47 @@
     json:  
 &emsp;&emsp;&emsp;&emsp;[  
 &emsp;&emsp;&emsp;&emsp;&emsp;{  
-&emsp;&emsp;&emsp;&emsp;&emsp;"ra": a0000001,  
-&emsp;&emsp;&emsp;&emsp;&emsp;"nome": "nome_teste",  
-&emsp;&emsp;&emsp;&emsp;&emsp;"periodo": 2,  
-&emsp;&emsp;&emsp;&emsp;&emsp;"cpf": "00000000000",  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"ra": a0000001,  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"nome": "nome_teste",  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"periodo": 2,  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"cpf": "00000000000"  
 &emsp;&emsp;&emsp;&emsp;&emsp;},  
 &emsp;&emsp;&emsp;&emsp;&emsp;{  
-&emsp;&emsp;&emsp;&emsp;&emsp;"ra": a0000002,  
-&emsp;&emsp;&emsp;&emsp;&emsp;"nome": "nome_teste",  
-&emsp;&emsp;&emsp;&emsp;&emsp;"periodo": "descricao_teste",  
-&emsp;&emsp;&emsp;&emsp;&emsp;"cpf": "00000000000",  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"ra": a0000002,  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"nome": "nome_teste",  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"periodo": "descricao_teste",  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"cpf": "00000000000"  
 &emsp;&emsp;&emsp;&emsp;&emsp;}  
 &emsp;&emsp;&emsp;&emsp;]  
 	Código de Status: 200 OK
-### 1.1.2. GET (específico):
-  * Rota: _/ALUNO/GET_BY_ID_
+### 1.1.2. GET (específico):  
+  * Rota: _/ALUNO/GET_BY_ID_  
   * Descrição: Retorna uma intância aluno específica.
-  * Parâmetros:   
-    json:
-&emsp;&emsp;&emsp;&emsp;&emsp;{
-&emsp;&emsp;&emsp;&emsp;&emsp;"ra": "a0000001"
-&emsp;&emsp;&emsp;&emsp;&emsp;}
+  * Parâmetros: <br>  
+    json:  
+&emsp;&emsp;&emsp;&emsp;&emsp;{  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"ra": "a0000001"  
+&emsp;&emsp;&emsp;&emsp;&emsp;}  
   * Resposta de sucesso:<br>  
     json:   
 &emsp;&emsp;&emsp;&emsp;&emsp;{  
-&emsp;&emsp;&emsp;&emsp;&emsp;"ra": a0000001,  
-&emsp;&emsp;&emsp;&emsp;&emsp;"nome": "nome_teste",  
-&emsp;&emsp;&emsp;&emsp;&emsp;"periodo": 2,  
-&emsp;&emsp;&emsp;&emsp;&emsp;"cpf": "00000000000",  
-&emsp;&emsp;&emsp;&emsp;&emsp;},   
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"ra": a0000001,  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"nome": "nome_teste",  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"periodo": 2,  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"cpf": "00000000000"  
+&emsp;&emsp;&emsp;&emsp;&emsp;}   
 	Código de Status: 200 OK
 ### 1.1.3. POST:
   * Rota: _/ALUNO/CREATE_
   * Descrição: Cria uma intância nova de aluno.
-  * Parâmetros:  
+  * Parâmetros: <br>  
     json:  
 &emsp;&emsp;&emsp;&emsp;&emsp;{  
 &emsp;&emsp;&emsp;&emsp;&emsp;"nome": "Teste4",  
 &emsp;&emsp;&emsp;&emsp;&emsp;"periodo": 2,  
 &emsp;&emsp;&emsp;&emsp;&emsp;"cpf": "11111111111"  
 &emsp;&emsp;&emsp;&emsp;&emsp;}  
-  * Resposta de sucesso:<br>  
+  * Resposta de sucesso: <br>  
     json:  
 &emsp;&emsp;&emsp;&emsp;&emsp;{  
 &emsp;&emsp;&emsp;&emsp;&emsp;"sucesso": "Aluno adicionado com sucesso"  
