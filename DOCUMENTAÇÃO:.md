@@ -43,7 +43,9 @@
 &emsp;&emsp;&emsp;&emsp;]  
 	Código de Status: 200 OK
 ***
-# PROFESSORES  
+## PROFESSORES  
 ***
-# VAGAS  
+## VAGAS  
+***
+# MODELS
 
